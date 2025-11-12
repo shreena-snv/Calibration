@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Name</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body{
+      height:100vh;margin:0;display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(135deg,#ff7b00,#e65100);
+      font-family:"Poppins",sans-serif;color:#fff;
+    }
+    .welcome-box{
+      background:#fff;color:#333;border-radius:20px;text-align:center;
+      padding:60px 40px;width:95%;max-width:500px;
+      box-shadow:0 8px 25px rgba(0,0,0,.25);animation:fadeIn .7s ease-in-out;
+    }
+    .welcome-box img{width:80px;height:80px;margin-bottom:20px;}
+    .welcome-box h2{color:#e65100;font-weight:700;margin-bottom:10px;}
+    .welcome-box p{font-size:1rem;margin-bottom:30px;color:#555;}
+    .btn-orange{
+      background:linear-gradient(90deg,#ff7b00,#e65100);border:none;
+      padding:12px 30px;border-radius:10px;color:#fff;font-weight:600;
+      box-shadow:0 4px 10px rgba(230,81,0,.3);
+      transition:all .3s ease;text-decoration:none;
+    }
+    .btn-orange:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(230,81,0,.5);}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+  </style>
+</head>
+
+<body>
+  <div class="welcome-box">
+    <img src="/Users/shreenavachhani/Desktop/Clint website/Logo.jpg" alt="Logo" />
+    <h2 id="welcomeName">Welcome!</h2>
+    <p>We’re glad to have you here 🎉<br> Explore our services and enjoy your experience.</p>
+    <a href="index.html" class="btn-orange">Go to Home</a>
+  </div>
+
+  <script>
+    // Read name from localStorage and show it
+    const name = localStorage.getItem("userName") || "Guest";
+    document.getElementById("welcomeName").textContent = "Welcome, " + name + "!";
+    // Optional: clear the stored name after showing it
+    localStorage.removeItem("userName");
+  </script>
+</body>
+</html>

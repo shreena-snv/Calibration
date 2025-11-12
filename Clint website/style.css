@@ -1,0 +1,143 @@
+:root {
+  --orange-start: #ff7b00;
+  --orange-end: #e65100;
+  --bg-light: #ffe6cc;
+  --text-dark: #2e2e2e;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+.navbar-brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.brand-text span:first-child {
+  font-weight: 700;
+}
+.brand-text span:last-child {
+  font-size: 0.8rem;
+  color: #777;
+}
+.navbar-nav .nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: var(--orange-end) !important;
+}
+
+/* BUTTONS */
+.btn-orange {
+  background: linear-gradient(90deg, var(--orange-start), var(--orange-end));
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(230,81,0,0.3);
+}
+.btn-orange:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(230,81,0,0.5);
+}
+
+/* SECTIONS */
+section {
+  padding: 90px 0;
+}
+section:nth-of-type(odd) {
+  background: linear-gradient(135deg, var(--bg-light), #ffd699);
+}
+section:nth-of-type(even) {
+  background: #fff;
+}
+
+.breadcrumb-line {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+.breadcrumb-line span {
+  color: var(--orange-end);
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(255,123,0,0.15);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(230,81,0,0.3);
+}
+.service-card img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+footer {
+  background: linear-gradient(90deg, var(--orange-start), var(--orange-end));
+  color: #fff;
+  text-align: center;
+  padding: 25px 0;
+}
+@media (max-width: 991px) {
+  .navbar .btn-orange {
+    width: 100%;
+  }
+}
+/* --- Navbar Fix for Clickable Button --- */
+/* make sure the navbar items are clickable */
+.navbar {
+  position: relative;
+  z-index: 1050;
+}
+
+.navbar .btn-orange {
+  position: relative;
+  z-index: 1100;
+  cursor: pointer;
+}
+
+
+.navbar .btn-orange {
+  cursor: pointer;
+}
+
+.navbar-collapse.show {
+  background-color: #fff; /* optional for mobile menu visibility */
+}
+
+@media (max-width: 991px) {
+  .navbar .btn-orange {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+

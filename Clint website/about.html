@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Phinix Metrology Lab LLP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 120,
+      });
+    });
+  </script>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="Logo.jpg" alt="Logo" style="height:50px;width:auto;" />
+        <span class="ms-2 fw-semibold">Phinix Metrology Lab LLP</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainMenu">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Our Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="quality.html">Quality Policy</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-orange ms-lg-3 mt-2 mt-lg-0">Log In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="mt-5 pt-5">
+    <div class="container">
+      <div class="breadcrumb-line mb-3">Home >> <span>About Us</span></div>
+
+      <div class="card p-4 shadow-sm" data-aos="fade-up">
+        <div class="row align-items-center g-4">
+          
+          <!-- Left Text -->
+          <div class="col-lg-7">
+            <h3 class="text-orange fw-bold mb-3">About Phinix Metrology Lab LLP</h3>
+            <p>
+              Phinix Metrology Lab LLP is a trusted name in calibration, measurement, and quality assurance.
+              With more than two decades of excellence, our mission is to deliver accurate results and build
+              long-term relationships through integrity and innovation.
+            </p>
+
+            <h5 class="text-orange fw-semibold mt-4">Our Mission</h5>
+            <p>To deliver top-quality calibration services and ensure customer satisfaction through precision and professionalism.</p>
+
+            <h5 class="text-orange fw-semibold mt-3">Our Vision</h5>
+            <p>To become a global benchmark in calibration and testing by continually improving our processes and expertise.</p>
+
+            <h5 class="text-orange fw-semibold mt-3">Core Values</h5>
+            <ul>
+              <li>Integrity and transparency in all services</li>
+              <li>Uncompromising focus on quality and accuracy</li>
+              <li>Customer-first mindset</li>
+              <li>Innovation and continuous learning</li>
+            </ul>
+          </div>
+
+          <!-- Right Images -->
+          <div class="col-lg-5 text-center">
+            <div class="row g-3">
+              <div class="col-12">
+                <img src="/Users/shreenavachhani/Desktop/Clint website/certificate1.png" alt="Office Image" class="img-fluid rounded shadow-sm" style="max-height:250px; object-fit:cover;">
+              </div>
+              <div class="col-12">
+                <img src="/Users/shreenavachhani/Desktop/Clint website/certificate2.png" alt="Certificate Image" class="img-fluid rounded shadow-sm" style="max-height:250px; object-fit:cover;">
+              </div>
+            </div>
+            <p class="mt-3 text-muted"><small>Our Lab & Accreditation Certificates</small></p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 bg-orange text-white mt-5">
+    <small>© <span id="year"></span> Phinix Metrology Lab LLP | Made with HTML, CSS & Bootstrap</small>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
